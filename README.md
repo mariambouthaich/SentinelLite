@@ -19,7 +19,7 @@ React + Vite + Tailwind · FastAPI + Pydantic · Pandas · scikit-learn · Postg
 ## Démarrage avec Docker
 
 ```bash
-python scripts/init_env.py        # crée .env avec des secrets aléatoires (Windows : py scripts/init_env.py)
+py scripts/init_env.py        # crée .env avec des secrets aléatoires (Windows : py scripts/init_env.py)
 docker compose up --build -d --wait
 ```
 
@@ -80,8 +80,6 @@ cd backend && python -m pytest        # nécessite la base sentinellite_test (d�
 - [Rapport de tests et conformité au cahier des charges](docs/rapport-de-tests.md)
 - [Limites et améliorations](docs/limites.md)
 - [Format des journaux](data/FORMAT.md)
-
-## Publier sur GitHub
 
 ```bash
 git init && git add . && git status      # vérifier que .env n'apparaît pas
