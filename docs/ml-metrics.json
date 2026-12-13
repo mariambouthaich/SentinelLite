@@ -1,0 +1,62 @@
+{
+  "windows": 443,
+  "suspicious_windows": 10,
+  "threshold": 0.6749,
+  "window": "10min",
+  "features": [
+    "events",
+    "failures",
+    "user_failures",
+    "ip_failures",
+    "ip_events",
+    "hour"
+  ],
+  "parameters": {
+    "n_estimators": 200,
+    "max_samples": 256,
+    "random_state": 42
+  },
+  "model": {
+    "tp": 7,
+    "fp": 13,
+    "fn": 3,
+    "precision": 0.35,
+    "recall": 0.7,
+    "f1": 0.467
+  },
+  "rules": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "per_scenario": {
+    "brute_force": {
+      "windows": 1,
+      "found_by_model": 1,
+      "found_by_rules": 1
+    },
+    "burst": {
+      "windows": 1,
+      "found_by_model": 0,
+      "found_by_rules": 1
+    },
+    "new_context": {
+      "windows": 1,
+      "found_by_model": 0,
+      "found_by_rules": 1
+    },
+    "off_hours": {
+      "windows": 1,
+      "found_by_model": 0,
+      "found_by_rules": 1
+    },
+    "password_spraying": {
+      "windows": 6,
+      "found_by_model": 6,
+      "found_by_rules": 6
+    }
+  }
+}

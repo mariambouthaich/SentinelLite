@@ -1,0 +1,7 @@
+timestamp,source_ip,username,event_type,status,source
+2026-10-24T09:32:00Z,192.0.2.15,demo_user,login_failed,failure,synthetic-auth-log
+date-invalide,192.0.2.15,demo_user,login_failed,failure,synthetic-auth-log
+2026-10-24T09:33:00Z,999.1.1.1,demo_user,login_failed,failure,synthetic-auth-log
+2026-10-24T09:34:00Z,192.0.2.15,,login_failed,failure,synthetic-auth-log
+2026-10-24T09:35:00Z,192.0.2.15,demo_user,type_inconnu,failure,synthetic-auth-log
+2026-10-24T09:32:00Z,192.0.2.15,demo_user,login_failed,failure,synthetic-auth-log
