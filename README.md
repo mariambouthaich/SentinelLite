@@ -1,6 +1,6 @@
 # SentinelLite
 
-Mini-SIEM de démonstration : import de journaux, détection par règles, détection d'anomalies (Isolation Forest) et tableau de bord sécurisé. **Toutes les données fournies sont synthétiques.**
+Mini-SIEM (Security Information and Event Management) de démonstration : import de journaux, détection par règles, détection d'anomalies (Isolation Forest) et tableau de bord sécurisé. **Toutes les données fournies sont synthétiques.**
 
 ## Problématique et objectif
 
