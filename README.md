@@ -1,4 +1,4 @@
-# SentinelLite (sentinelle = soldat, Lite = légère 
+# SentinelLite (sentinelle = soldat, Lite = légère )
 
 Mini-SIEM (Security Information and Event Management) de démonstration : import de journaux, détection par règles (5 règles) classé par degré de severité, détection d'anomalies (Isolation Forest) et tableau de bord sécurisé. **Toutes les données fournies sont synthétiques.**
 
