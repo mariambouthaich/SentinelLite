@@ -53,6 +53,8 @@ Prérequis : Python 3.13, Node.js 22, PostgreSQL 16.
    ```powershell
    Get-Content ..\.env | Where-Object { $_ -match '^[A-Z_]+=' } | ForEach-Object { $k,$v = $_ -split '=',2; Set-Item "env:$k" $v }
    ```
+   ![Uploading comment_fonctionne_sentinellite.png…]()
+
 4. Interface (autre terminal) : `cd frontend && npm ci && npm run dev`, puis http://localhost:5173.
 
 Documentation interactive de l'API : http://localhost:8000/docs.
