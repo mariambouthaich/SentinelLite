@@ -2,7 +2,7 @@
 
 Mini-SIEM (Security Information and Event Management) de démonstration : import de journaux, détection par règles (5 règles) classé par degré de severité, détection d'anomalies (Isolation Forest) et tableau de bord sécurisé. **Toutes les données fournies sont synthétiques.**
 
-## Problématique et objectif
+## Problématique et objectif de ce projet ce qu'il s'agit d'un probleme tres renconté dans la vie quotidienne.
 
 Lire des journaux à la main est lent et rend difficile la priorisation des incidents. SentinelLite centralise des événements, détecte les comportements suspects, explique chaque alerte et aide l'analyste à la traiter.
 
