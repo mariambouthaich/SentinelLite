@@ -27,8 +27,9 @@ Ouvrir http://localhost:8080. Identifiants : `ADMIN_EMAIL` / `ADMIN_PASSWORD` da
 Arrêter : `docker compose down` (ajouter `-v` pour effacer la base).
 
 ## Démarrage sans Docker
+## Démarrage sans Docker (Windows, invite de commandes)
 
-Prérequis : Python 3.13, Node.js 22, PostgreSQL 16.
+Prérequis : Python 3.12 ou 3.13, Node.js 22, PostgreSQL 16.
 
 1. Créer l'utilisateur et les bases (dans `psql` en administrateur) :
    ```sql
@@ -36,28 +37,28 @@ Prérequis : Python 3.13, Node.js 22, PostgreSQL 16.
    CREATE DATABASE sentinellite OWNER sentinel;
    CREATE DATABASE sentinellite_test OWNER sentinel;
    ```
-2. `python scripts/init_env.py`, puis dans `.env` mettre ce mot de passe dans `DATABASE_URL`.
-3. API :
-   ```bash
+2. Depuis la racine du projet, lancer `py scripts\init_env.py`, puis mettre ce mot de passe dans `DATABASE_URL` (fichier `.env`).
+3. Démarrer l'API :
+   ```bat
    cd backend
-   python -m venv .venv
-   source .venv/bin/activate          # Windows : .venv\Scripts\activate
+   py -m venv .venv
+   .venv\Scripts\activate
    pip install -r requirements-dev.txt
    alembic upgrade head
-   # charger les comptes depuis ../.env
-   set -a; . ../.env; set +a          # voir ci-dessous pour PowerShell
+   for /f "usebackq eol=# tokens=1,* delims==" %a in ("..\.env") do @set "%a=%b"
    python -m scripts.create_users
    uvicorn app.main:app --reload
    ```
-   PowerShell, à la place de la ligne `set -a` :
-   ```powershell
-   Get-Content ..\.env | Where-Object { $_ -match '^[A-Z_]+=' } | ForEach-Object { $k,$v = $_ -split '=',2; Set-Item "env:$k" $v }
+4. Démarrer l'interface (dans un autre terminal, depuis la racine) :
+   ```bat
+   cd frontend
+   npm ci
+   npm run dev
    ```
-   ![Uploading comment_fonctionne_sentinellite.png…]()
 
-4. Interface (autre terminal) : `cd frontend && npm ci && npm run dev`, puis http://localhost:5173.
+Interface : http://localhost:5173 · Documentation de l'API : http://localhost:8000/docs
 
-Documentation interactive de l'API : http://localhost:8000/docs.
+> Sous Linux ou macOS : utiliser `python3` pour créer l'environnement, `source .venv/bin/activate` pour l'activer et `set -a; . ../.env; set +a` pour charger `.env`.
 
 ## Démonstration (3 à 5 minutes)
 
