@@ -26,7 +26,6 @@ docker compose up --build -d --wait
 Ouvrir http://localhost:8080. Identifiants : `ADMIN_EMAIL` / `ADMIN_PASSWORD` dans `.env`.
 Arrêter : `docker compose down` (ajouter `-v` pour effacer la base).
 
-## Démarrage sans Docker
 ## Démarrage sans Docker (Windows, invite de commandes)
 
 Prérequis : Python 3.12 ou 3.13, Node.js 22, PostgreSQL 16.
